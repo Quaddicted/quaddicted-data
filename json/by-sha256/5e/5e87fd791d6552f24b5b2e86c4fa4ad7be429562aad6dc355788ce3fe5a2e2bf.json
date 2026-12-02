@@ -1,0 +1,266 @@
+{
+ "bytes": 2603714,
+ "description": "Short, emotionally charged map with red flowers and even yellow flowers.",
+ "files": {
+  "fluoxetine/fluoxetine.txt": {
+   "bytes": 1870,
+   "sha256": "4dfd1710c267d84343ee99d15cd0b987d3611748f6f5ccaa37099773e41c3427",
+   "timestamp": "2026-09-21T23:00:52.000Z"
+  },
+  "fluoxetine/maps/": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "timestamp": "2026-09-21T22:52:20.000Z"
+  },
+  "fluoxetine/maps/fluoxetine.bsp": {
+   "bytes": 2532396,
+   "sha256": "7a293e87feafb6f368741e5e82d35686c72cfd6bc66fb4c09d4700e7b578c8d4",
+   "timestamp": "2026-09-21T22:50:00.000Z"
+  },
+  "fluoxetine/maps/fluoxetine.lit": {
+   "bytes": 684791,
+   "sha256": "1a2946b02b46993155ddbf187ce299e8e5c1d2ac4115959e07f340cad68a4472",
+   "timestamp": "2026-09-21T22:50:00.000Z"
+  },
+  "fluoxetine/maps/fluoxetine.map": {
+   "bytes": 2676308,
+   "sha256": "d8427ce51ec773f54e7321ccf59863055688f165e11f7a5d6c7cc89fd86db88e",
+   "timestamp": "2026-09-21T22:49:46.000Z"
+  },
+  "fluoxetine/maps/fluoxetine.pts": {
+   "bytes": 73991,
+   "sha256": "3c80177dcc91b1eb87992070c799cf4ef9130c7a4053088a7333caf227392126",
+   "timestamp": "2026-09-19T16:46:14.000Z"
+  },
+  "fluoxetine/music/": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "timestamp": "2026-09-21T22:50:22.000Z"
+  },
+  "fluoxetine/music/track59.mp3": {
+   "bytes": 802063,
+   "sha256": "99f6c2655f1161071cd2f8d49908846c7ed52d7c8d5c7be61a84d213ceebcf3a",
+   "timestamp": "2026-09-11T19:48:26.000Z"
+  },
+  "fluoxetine/music/track59.ogg": {
+   "bytes": 387718,
+   "sha256": "86647bb51b5a1b8b54229d7370bb62a425c0a3e274482d85211c84615ef1801b",
+   "timestamp": "2026-09-11T19:56:20.000Z"
+  },
+  "fluoxetine/textures/": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "timestamp": "2026-09-21T22:50:22.000Z"
+  },
+  "fluoxetine/textures/city2_5.tga": {
+   "bytes": 9176,
+   "sha256": "be42bddae89a7d586a618314868207442af1e027faea3b8ca12ecc8ed4f79e32",
+   "timestamp": "2026-08-28T22:54:56.000Z"
+  },
+  "fluoxetine/textures/city5_7.tga": {
+   "bytes": 9437,
+   "sha256": "3d6e8b2add0feb5cce3d6268703f73d88a9f9c6b21e6be008cdd3d2124c1b54b",
+   "timestamp": "2026-08-28T22:58:32.000Z"
+  },
+  "fluoxetine/textures/flowergerm.tga": {
+   "bytes": 5216,
+   "sha256": "ee5f7c97b7d8ed1c240803d7da71bf1ba663d2be01922050380f3540af807dcd",
+   "timestamp": "2026-09-20T18:48:24.000Z"
+  },
+  "fluoxetine/textures/fluor4.tga": {
+   "bytes": 11199,
+   "sha256": "993b959671dec1011463b44b5928d2b4f4fda13fb00dc7521e736fba5f9dda50",
+   "timestamp": "2026-09-20T20:30:00.000Z"
+  },
+  "fluoxetine/textures/gay1.tga": {
+   "bytes": 795,
+   "sha256": "7e1cd9f068feecd5e98156c44d7874d62763fdb63822be0c83d1b56e75b7f478",
+   "timestamp": "2026-09-02T20:01:04.000Z"
+  },
+  "fluoxetine/textures/grass.tga": {
+   "bytes": 11844,
+   "sha256": "6e6b0b3864bce4796ca5a47be6a70f7e53f82f709a6bcc5542ca4456762f6d0a",
+   "timestamp": "2026-08-24T17:06:42.000Z"
+  },
+  "fluoxetine/textures/grassflower1.tga": {
+   "bytes": 12779,
+   "sha256": "3d5fcab75944fdd405e6b351fcdb066fa2105f91dcf4f66a47730d43fd8b2df9",
+   "timestamp": "2026-08-30T18:23:02.000Z"
+  },
+  "fluoxetine/textures/grassflower2.tga": {
+   "bytes": 12759,
+   "sha256": "e1449cfb83ea2481304d78e8e16119c17b41824a7e13c4abaadec0412427e6b2",
+   "timestamp": "2026-08-30T18:23:56.000Z"
+  },
+  "fluoxetine/textures/hate.tga": {
+   "bytes": 58561,
+   "sha256": "aefd60efaf0e9ac56d0dec4b13624aecf59e2ded5bb056b328df6fcbdbfb0a1c",
+   "timestamp": "2026-08-27T17:36:54.000Z"
+  },
+  "fluoxetine/textures/hedge.tga": {
+   "bytes": 12793,
+   "sha256": "e9a48358f16a525a5da0b620495b0a2d0c35873e26a9153f417bd318ddcf1b38",
+   "timestamp": "2026-08-30T18:14:16.000Z"
+  },
+  "fluoxetine/textures/hedge1.tga": {
+   "bytes": 12870,
+   "sha256": "8d98d867b81a54c8db2221f701cc27c36a8c926990fe7d2a7b465e854319d2de",
+   "timestamp": "2026-08-24T18:16:22.000Z"
+  },
+  "fluoxetine/textures/hedge2.tga": {
+   "bytes": 12740,
+   "sha256": "d5a418dbc356a62ac82d4600d567daaea0f8ed130e64a126ca3f575fb4f74e72",
+   "timestamp": "2026-08-24T18:16:10.000Z"
+  },
+  "fluoxetine/textures/mopeychud1.tga": {
+   "bytes": 65689,
+   "sha256": "849d12b3538fe08903782a901c37ebe37c2f8cf3c8f30abd5d8ca87640fe3eb4",
+   "timestamp": "2026-09-17T22:34:48.000Z"
+  },
+  "fluoxetine/textures/mopeychud2.tga": {
+   "bytes": 65569,
+   "sha256": "11bffbfc24f8b23ba427a5dd230f23b9b87f209b5b86fd07992de1d79a8477fa",
+   "timestamp": "2026-09-17T22:34:04.000Z"
+  },
+  "fluoxetine/textures/mopeychud3.tga": {
+   "bytes": 65216,
+   "sha256": "ad7f308921d533fd161a6d3e7ad43833ebcb7cf110f13a4a98fc51816da7206a",
+   "timestamp": "2026-09-17T22:34:34.000Z"
+  },
+  "fluoxetine/textures/mopeychud4.tga": {
+   "bytes": 66135,
+   "sha256": "13ef91bd140e434631cd3186837326d9441ae54ff8f4e9b899b40b0bd3051f1a",
+   "timestamp": "2026-09-17T22:34:20.000Z"
+  },
+  "fluoxetine/textures/mopeychud5.tga": {
+   "bytes": 57955,
+   "sha256": "2d7f43797cefc17682a572cfa240e4acc22cb52013d4a309320b3b2e065733c1",
+   "timestamp": "2026-09-15T20:09:14.000Z"
+  },
+  "fluoxetine/textures/prescrip1.tga": {
+   "bytes": 12489,
+   "sha256": "fd1ba8bfb903f154e2f4596836a7310bbb6ab6cda98930a2740c1a34d3eaf1ed",
+   "timestamp": "2026-08-28T22:49:54.000Z"
+  },
+  "fluoxetine/textures/prescrip2.tga": {
+   "bytes": 12616,
+   "sha256": "d28f91c9a5b07c01e95ee1447ba79cb21138e42d19e469414155f9296ba48a1c",
+   "timestamp": "2026-08-24T17:07:36.000Z"
+  },
+  "fluoxetine/textures/prescrip3.tga": {
+   "bytes": 12631,
+   "sha256": "7110c56e0047643354dbff2a4356273e6a8c35a7ee575b270f66f564ace25363",
+   "timestamp": "2026-08-28T22:50:52.000Z"
+  },
+  "fluoxetine/textures/prescrip4.tga": {
+   "bytes": 11239,
+   "sha256": "77c7ec498d1de86d8ffbf130cb7fbce5e3358bc322bd275bc800b7b3a6e14a34",
+   "timestamp": "2026-08-24T17:07:54.000Z"
+  },
+  "fluoxetine/textures/starwall1.tga": {
+   "bytes": 12279,
+   "sha256": "31ac5b0bf5bdbdd2b202260ca906270130d4e49bb88bb2a2d1c282f0286f601c",
+   "timestamp": "2026-08-24T17:08:06.000Z"
+  },
+  "fluoxetine/textures/starwall2.tga": {
+   "bytes": 12177,
+   "sha256": "79c38ffa976004616d4793739c3dc79d0021be116caaa39edc53e70db9493b3d",
+   "timestamp": "2026-08-24T17:08:14.000Z"
+  },
+  "fluoxetine/textures/starwall3.tga": {
+   "bytes": 12671,
+   "sha256": "e513f2fc1909bb327df3627428ba6f05b9516ea334eb4bea21cc954b616e9fe5",
+   "timestamp": "2026-08-24T17:08:22.000Z"
+  },
+  "fluoxetine/textures/starwall4.tga": {
+   "bytes": 12595,
+   "sha256": "4b2563000d079d285d07576606ee383387a13dd7caeff05f2991bd09a6340ca0",
+   "timestamp": "2026-08-24T17:08:36.000Z"
+  },
+  "fluoxetine/textures/water2.tga": {
+   "bytes": 6892,
+   "sha256": "c229ae2a91220d0a8b4aba4fb386ce6aef5972d98ecc009d369aa6d72b0c2ff3",
+   "timestamp": "2026-08-28T22:53:16.000Z"
+  },
+  "fluoxetine/textures/wizflowers.tga": {
+   "bytes": 12862,
+   "sha256": "6131e3deda75b6126d7a94db6d9dfe5352188dfc59a02d46e2e72217a15a38c1",
+   "timestamp": "2026-09-05T21:55:22.000Z"
+  },
+  "fluoxetine/textures/wizflowers1.tga": {
+   "bytes": 12863,
+   "sha256": "9b01adaa54800bb7d4b1becfb36c914e1b3417ed8b66527857586bcc53da4924",
+   "timestamp": "2026-09-05T21:56:54.000Z"
+  },
+  "fluoxetine/textures/{flowerpetals1.tga": {
+   "bytes": 20598,
+   "sha256": "7b01fb42fd4acc3a27d60feaa19fb8ce5cdddd00f039372fffaf51bd423c9de1",
+   "timestamp": "2026-09-20T18:50:28.000Z"
+  },
+  "fluoxetine/textures/{flowerpetals2.tga": {
+   "bytes": 20507,
+   "sha256": "eb08363ebd7c7e031931b2c16f649a42c0539ff8b9acbb548c8fce805c77cc18",
+   "timestamp": "2026-09-20T18:50:10.000Z"
+  },
+  "fluoxetine/textures/{flowers.tga": {
+   "bytes": 15565,
+   "sha256": "83021bf3611c668bcff2c2da1b7a754a2e7d3c55b0da15d2b644184625455676",
+   "timestamp": "2026-08-30T18:24:50.000Z"
+  },
+  "fluoxetine/textures/{flowers1.tga": {
+   "bytes": 15526,
+   "sha256": "0a87f48fdfdf6c4f6690c2e6ede875ee728fa81be9bb05a7b2e2c72e58baf7a5",
+   "timestamp": "2026-08-30T18:25:00.000Z"
+  },
+  "fluoxetine/textures/{gay2.tga": {
+   "bytes": 8019,
+   "sha256": "53e698c3b3bf6ecba1f1e96595ce088c241c67c5fbe86ab0611d91012179c0a2",
+   "timestamp": "2026-09-02T20:41:24.000Z"
+  },
+  "fluoxetine/textures/{grassoverhang.tga": {
+   "bytes": 4003,
+   "sha256": "584f5ebeb892c767b7ac08633ee1835f8ee765d6b50344060d1a1a8cc542a374",
+   "timestamp": "2026-09-07T21:10:24.000Z"
+  },
+  "fluoxetine/textures/{hedgedet.tga": {
+   "bytes": 15877,
+   "sha256": "b0c83f74fac7bccc434b38730a9d3a01935afa81fc8dd2d790c46919fcecbf2e",
+   "timestamp": "2026-08-30T19:23:08.000Z"
+  },
+  "fluoxetine/wad/": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "timestamp": "2026-09-21T22:50:22.000Z"
+  },
+  "fluoxetine/wad/fluoxetine.wad": {
+   "bytes": 472792,
+   "sha256": "a6e6ffd89b55a33f811297785c0193b92db65550695fbaee1c7225420f437e44",
+   "timestamp": "2026-09-20T20:27:42.000Z"
+  }
+ },
+ "install": {
+  "extractmapping": {
+   "/": "/"
+  }
+ },
+ "json_version": "2025.09.27",
+ "sha256": "5e87fd791d6552f24b5b2e86c4fa4ad7be429562aad6dc355788ce3fe5a2e2bf",
+ "tags": [
+  "filename=fluoxetine.zip",
+  "game=quake",
+  "game_mode=singleplayer",
+  "type=map",
+  "title=fluoxetine",
+  "author=Untrue",
+  "release_date=2026-09-21",
+  "link=https://discuss.quaddicted.com/t/tracking-new-releases-for-addition-to-the-database/2585/893",
+  "startmap=fluoxetine",
+  "map_size=small",
+  "music=custom",
+  "source=included"
+ ],
+ "urls": [
+  "https://www.quaddicted.com/files/by-sha256/5e/5e87fd791d6552f24b5b2e86c4fa4ad7be429562aad6dc355788ce3fe5a2e2bf/fluoxetine.zip",
+  "https://quaketastic.com/files/fluoxetine.zip"
+ ]
+}
