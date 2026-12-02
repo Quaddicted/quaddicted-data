@@ -1,0 +1,48 @@
+{
+ "bytes": 500528,
+ "description": "The sixth and final map in the Colony episode.",
+ "files": {
+  "colony6.bsp": {
+   "bytes": 980644,
+   "sha256": "5358e82d7ee5716d9170a2a32d758eecd3648f56ee0268605bb131af26fbbab1",
+   "timestamp": "2026-10-11T21:31:54.000Z"
+  },
+  "colony6.map": {
+   "bytes": 695679,
+   "sha256": "087ee09838ae844bf7bab6eaaf1c6036c977b78e047815c956258472329af011",
+   "timestamp": "2026-10-11T21:38:20.000Z"
+  },
+  "colony6.txt": {
+   "bytes": 1112,
+   "sha256": "655bc1f5edec3bf67b05bde7bf862a72a28d24251769c717b1f652322cd4456a",
+   "timestamp": "2026-10-11T21:31:46.000Z"
+  }
+ },
+ "install": {
+  "extractmapping": {
+   "/": "/id1/maps/",
+   "/colony6.map": null
+  }
+ },
+ "json_version": "2025.09.27",
+ "sha256": "cd092a645870ce39bbaf9c232df9572b3558bab107e6387d9ee3dd2aaf06d2a2",
+ "tags": [
+  "filename=colony6.zip",
+  "author=Mark Turner",
+  "title=Colony 6: Venom",
+  "release_date=2026-10-11",
+  "link=https://discuss.quaddicted.com/t/tracking-new-releases-for-addition-to-the-database/2585/892",
+  "type=map",
+  "map_size=small",
+  "game=quake",
+  "game_mode=singleplayer",
+  "game_mode=deathmatch",
+  "game_mode=cooperative",
+  "source=included",
+  "startmap=colony6"
+ ],
+ "urls": [
+  "https://www.quaketastic.com/files/colony6.zip",
+  "https://www.quaddicted.com/files/by-sha256/cd/cd092a645870ce39bbaf9c232df9572b3558bab107e6387d9ee3dd2aaf06d2a2/colony6.zip"
+ ]
+}
