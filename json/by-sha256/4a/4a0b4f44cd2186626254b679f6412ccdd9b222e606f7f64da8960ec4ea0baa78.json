@@ -1,0 +1,53 @@
+{
+ "bytes": 1596299,
+ "description": "A medium sized, wizard themed map with a few monster closets.",
+ "files": {
+  "slipsp1/": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "timestamp": "2026-10-31T12:19:24.000Z"
+  },
+  "slipsp1/slipsp1.bsp": {
+   "bytes": 2981116,
+   "sha256": "d9dc2fe17b4a529babb24de43e62ce6b2c943941de7ef849d9eed792f6b870e5",
+   "timestamp": "2026-10-31T12:07:58.000Z"
+  },
+  "slipsp1/slipsp1.map": {
+   "bytes": 2104608,
+   "sha256": "4841ada848023f2b9ec497615929e2d68e4eba8a8aa7a4af1485ba2e39b422a2",
+   "timestamp": "2026-10-31T12:07:24.000Z"
+  },
+  "slipsp1/slipsp1_readme.txt": {
+   "bytes": 1711,
+   "sha256": "fa84bb3dedc1fb9bcccc3afdecba59eafcf696af03f9e932a276bbb10ac1ca26",
+   "timestamp": "2026-10-31T11:59:32.000Z"
+  }
+ },
+ "install": {
+  "extractmapping": {
+   "/slipsp1/": "/target/path",
+   "/slipsp1/slipsp1.map": ""
+  }
+ },
+ "json_version": "2025.09.27",
+ "sha256": "4a0b4f44cd2186626254b679f6412ccdd9b222e606f7f64da8960ec4ea0baa78",
+ "tags": [
+  "filename=slipsp1.zip",
+  "title=Dubious Domicile",
+  "author=McSlippin",
+  "release_date=2026-10-31",
+  "link=https://discuss.quaddicted.com/t/tracking-new-releases-for-addition-to-the-database/2585/894",
+  "type=map",
+  "game_mode=singleplayer",
+  "startmap=slipsp1",
+  "map_size=medium",
+  "theme=wizard",
+  "theme=sewer",
+  "theme=vanilla",
+  "source=included",
+  "game=quake"
+ ],
+ "urls": [
+  "https://www.quaddicted.com/files/by-sha256/4a/4a0b4f44cd2186626254b679f6412ccdd9b222e606f7f64da8960ec4ea0baa78/slipsp1.zip"
+ ]
+}
