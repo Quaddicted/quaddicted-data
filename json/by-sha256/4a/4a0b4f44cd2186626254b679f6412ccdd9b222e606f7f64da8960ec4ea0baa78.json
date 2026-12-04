@@ -25,11 +25,11 @@
  },
  "install": {
   "extractmapping": {
-   "/slipsp1/": "/target/path",
+   "/slipsp1/": "/id1/maps/",
    "/slipsp1/slipsp1.map": ""
   }
  },
- "json_version": "2025.09.27",
+ "json_version": "20250720-fromsolr",
  "sha256": "4a0b4f44cd2186626254b679f6412ccdd9b222e606f7f64da8960ec4ea0baa78",
  "tags": [
   "filename=slipsp1.zip",
@@ -48,6 +48,6 @@
   "game=quake"
  ],
  "urls": [
-  "https://www.quaddicted.com/files/by-sha256/4a/4a0b4f44cd2186626254b679f6412ccdd9b222e606f7f64da8960ec4ea0baa78/slipsp1.zip"
+  "https://quaketastic.com/files/single_player/maps/slipsp1.zip"
  ]
 }
