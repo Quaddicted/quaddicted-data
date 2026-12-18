@@ -1,0 +1,106 @@
+{
+ "bytes": 15051014,
+ "files": {
+  "chaotichell/": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "timestamp": "2026-11-11T20:51:12.000Z"
+  },
+  "chaotichell/Doom3_hell.wad": {
+   "bytes": 3269100,
+   "sha256": "c6e26408a5f5d9bf337cc6455acb4f3db582dbc2101b032e30864d28d9714276",
+   "timestamp": "2006-06-29T21:34:40.000Z"
+  },
+  "chaotichell/START.WAD": {
+   "bytes": 649172,
+   "sha256": "474f4f0bac536fa0791a5cb141bef575d0e19d11ca16540994f64e6eebbf715f",
+   "timestamp": "1996-07-02T14:30:34.000Z"
+  },
+  "chaotichell/apoc.wad": {
+   "bytes": 2851932,
+   "sha256": "8664720afb6d766156fbd7501a914813745b847a574924af388da35e1d6c4424",
+   "timestamp": "2002-06-24T03:08:24.000Z"
+  },
+  "chaotichell/chaotichell.pts": {
+   "bytes": 173365,
+   "sha256": "fecf11958cd196bb14658dc75727ecf578c6cfe4d2d3e5220fad67b68f89ee13",
+   "timestamp": "2026-11-11T20:23:56.000Z"
+  },
+  "chaotichell/config.cfg": {
+   "bytes": 3182,
+   "sha256": "40d812ba99a3ee0d59b081ed291ac23a2ddbafed64377cd3cd5e8b04ac65cdb2",
+   "timestamp": "2026-11-11T20:49:40.000Z"
+  },
+  "chaotichell/kdmtex.wad": {
+   "bytes": 1857356,
+   "sha256": "d3c875f52ece63c942c60a429209f69b988099fbadeb7fa96b860ac572e0445a",
+   "timestamp": "2002-06-22T20:15:50.000Z"
+  },
+  "chaotichell/maps/": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "timestamp": "2026-11-11T20:32:52.000Z"
+  },
+  "chaotichell/maps/chaotichell.bsp": {
+   "bytes": 3660348,
+   "sha256": "c7c2127d2f9bd49e659ed4acfff149c76b8166f62178d47ea2d68cf2fe3b7514",
+   "timestamp": "2026-11-11T20:23:58.000Z"
+  },
+  "chaotichell/maps/chaotichell.map": {
+   "bytes": 1115045,
+   "sha256": "cba0d592bced68f1300cb226aaf780ab11fcc081c33f211421187e8290b41d9b",
+   "timestamp": "2026-11-11T20:23:50.000Z"
+  },
+  "chaotichell/readme.txt": {
+   "bytes": 834,
+   "sha256": "fd665bf1d2faac411a83bd8ab8e8a35f826d5f09d64787b9703a6953c641cd7b",
+   "timestamp": "2026-11-11T21:09:08.000Z"
+  },
+  "chaotichell/skips_2018.wad": {
+   "bytes": 33084,
+   "sha256": "7b93b32f12878cc640fb339cd586368ff7d7946649d102a003de114a0601736a",
+   "timestamp": "2018-01-25T17:29:10.000Z"
+  },
+  "chaotichell/sound/": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "timestamp": "2026-11-11T20:40:40.000Z"
+  },
+  "chaotichell/sound/tag2dl/": {
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "timestamp": "2026-11-11T20:40:40.000Z"
+  },
+  "chaotichell/sound/tag2dl/tag2dl.wav": {
+   "bytes": 12525664,
+   "sha256": "92ea3afb588c4d4aab92e5da3a9f3933bbe403863fc8e34dbfdacb35bdd1ebbd",
+   "timestamp": "2023-12-13T21:43:26.000Z"
+  }
+ },
+ "install": {
+  "extractmapping": {
+   "/chaotichell/maps/chaotichell.bsp": "/ad/maps/chaotichell.bsp",
+   "/chaotichell/readme.txt": "/ad/chaotichell.txt",
+   "/chaotichell/sound/": "/ad/sound/"
+  }
+ },
+ "json_version": "2025.09.27",
+ "sha256": "321edb4da8def1cb87fd15bcd4b55a54531927571b4a5bfbebbbf7f2def41657",
+ "tags": [
+  "filename=chaotichell.zip",
+  "release_date=2026-11-11",
+  "author=Xenos",
+  "title=Chaotic Hell",
+  "link=https://discuss.quaddicted.com/t/chaotic-hell-my-second-map/8332",
+  "link=https://archive.org/details/chaotichell",
+  "type=map",
+  "game_mode=singleplayer",
+  "mod=ad",
+  "commandline=-game ad",
+  "depends=('ad=1.80')",
+  "startmap=chaotichell"
+ ],
+ "urls": [
+  "https://archive.org/download/chaotichell/chaotichell.zip"
+ ]
+}
