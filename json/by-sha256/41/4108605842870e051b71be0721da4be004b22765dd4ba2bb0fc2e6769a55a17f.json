@@ -1,6 +1,6 @@
 {
  "bytes": 665594,
- "description": "One vanilla quake map created in Trenchbroom within 3 weeks. Step into a military base to discover the secrets in its basement.",
+ "description": "One vanilla quake map created in Trenchbroom within 3 weeks. Step into a military base to discover the secrets in its basement. test",
  "files": {
   "basetohell.bsp": {
    "bytes": 1377976,
@@ -21,7 +21,7 @@
  "install": {
   "extract": "{base}/id1/maps/"
  },
- "json_version": "2025.09.27",
+ "json_version": "20250720-fromsolr",
  "sha256": "4108605842870e051b71be0721da4be004b22765dd4ba2bb0fc2e6769a55a17f",
  "tags": [
   "author=Piqulsky",
@@ -34,9 +34,9 @@
   "startmap=basetohell",
   "theme=base",
   "theme=sewer",
-  "type=map"
+  "type=mapa"
  ],
- "urls": [  
+ "urls": [
   "https://www.quaddicted.com/files/by-sha256/41/4108605842870e051b71be0721da4be004b22765dd4ba2bb0fc2e6769a55a17f/basetohell.zip",
   "https://www.slipseer.com/index.php?resources/base-to-hell.619/version/1195/download&file=7981"
  ]
