@@ -1,5 +1,6 @@
 {
  "bytes": 15051014,
+ "description": "A hell themed map with a large base part and some floating islands.",
  "files": {
   "chaotichell/": {
    "bytes": 0,
@@ -98,7 +99,11 @@
   "mod=ad",
   "commandline=-game ad",
   "depends=('ad=1.80')",
-  "startmap=chaotichell"
+  "music=custom",
+  "startmap=chaotichell",
+  "theme=base",
+  "theme=hell",
+  "theme=floating-islands"
  ],
  "urls": [
   "https://archive.org/download/chaotichell/chaotichell.zip"
