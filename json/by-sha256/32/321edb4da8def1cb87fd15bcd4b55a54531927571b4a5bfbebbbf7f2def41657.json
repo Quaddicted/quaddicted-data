@@ -85,7 +85,7 @@
    "/chaotichell/sound/": "/ad/sound/"
   }
  },
- "json_version": "2025.09.27",
+ "json_version": "20250720-fromsolr",
  "sha256": "321edb4da8def1cb87fd15bcd4b55a54531927571b4a5bfbebbbf7f2def41657",
  "tags": [
   "filename=chaotichell.zip",
@@ -103,7 +103,8 @@
   "startmap=chaotichell",
   "theme=base",
   "theme=hell",
-  "theme=floating-islands"
+  "theme=floating-islands",
+  "game=quake"
  ],
  "urls": [
   "https://archive.org/download/chaotichell/chaotichell.zip"
